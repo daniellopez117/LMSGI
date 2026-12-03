@@ -90,3 +90,41 @@
     max-width: 420px;
     height: auto;
 }
+
+.about {
+    background-color: #f9f4f4;
+    padding: 100px 0;
+    width: 1300px;
+}
+
+.orden {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.imgabout img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+
+}
+
+.textabout {
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.6;
+    flex: 1;
+    text-align: center;
+}
+
+.about p {
+    font-family: "Courier New", Courier, monospace;
+}
