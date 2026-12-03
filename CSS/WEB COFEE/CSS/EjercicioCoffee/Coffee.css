@@ -93,15 +93,20 @@
 
 .about {
     background-color: #f9f4f4;
-    padding: 100px 0;
-    width: 1300px;
+    color: #000000;
+    padding: auto 0;
+    height: 800px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .orden {
-    max-width: 1300px;
+   max-width: 1300px;
+    width: 100%;
     margin: 0 auto;
     padding: 0 40px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -114,17 +119,28 @@
     border-radius: 50%;
     object-fit: cover;
     display: block;
-
 }
 
 .textabout {
-    color: #000000;
     font-size: 20px;
-    line-height: 1.6;
+    line-height: 36px;
     flex: 1;
     text-align: center;
 }
 
+.textabout h2 {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+}
+
+
 .about p {
     font-family: "Courier New", Courier, monospace;
+    font-size: 18px;
+    line-height: 36px;
+    margin: 0 auto;
 }
