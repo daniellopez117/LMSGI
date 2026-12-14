@@ -10,13 +10,13 @@
 .body {
     background-color: #3b141c;
     color: #eeeaea;
+    min-height: 100vh;
 }
 
-
 .header {
-    display: grid;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    grid-template-columns: 1fr auto;
     padding: 25px 15%;
 }
 
@@ -26,9 +26,10 @@
     text-decoration: none;
 }
 
-.menu ul li {
-    display: inline-block;
-    margin-left: 28px;
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
 }
 
 .menu ul li a {
@@ -37,13 +38,17 @@
     font-size: 18px;
 }
 
-
 .section {
-    display: grid;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     padding: 60px 15%;
     min-height: 85vh;
-    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.bien {
+    flex: 1;
 }
 
 .bien h1 {
@@ -71,7 +76,7 @@
     padding: 10px 24px;
     border-radius: 30px;
     margin-right: 15px;
-
+    cursor: pointer;
 }
 
 .bien button a {
@@ -80,9 +85,10 @@
     font-weight: 600;
 }
 
-
 .imagen {
-    text-align: right;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .imagen img {
@@ -95,7 +101,7 @@
     background-color: #f9f4f4;
     color: #000000;
     padding: auto 0;
-    height: 800px;
+    height: 1000px;
     width: 100%;
     display: flex;
     align-items: center;
@@ -103,7 +109,7 @@
 }
 
 .orden {
-   max-width: 1300px;
+    max-width: 1300px;
     width: 100%;
     margin: 0 auto;
     padding: 0 40px;
@@ -143,4 +149,34 @@
     font-size: 18px;
     line-height: 36px;
     margin: 0 auto;
+}
+
+.ourmenu {
+    background-color: #b60606;
+    color: #000000;
+    padding: auto 0;
+    height: 1000px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tarjeta1 {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+
+}
+.tarjeta2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.tarjeta3 {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+
 }
