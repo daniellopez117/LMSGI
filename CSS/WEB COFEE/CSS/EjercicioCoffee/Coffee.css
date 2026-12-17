@@ -37,6 +37,15 @@
     color: #ffffff;
     text-decoration: none;
     font-size: 18px;
+    display: inline-block;
+  transition: all 0.4s ease;
+}
+
+.menu ul li a:hover {
+    color: #000000;
+    background-color: #ffffff;
+     transform: scale(1.2);
+    
 }
 
 .section {
@@ -78,12 +87,24 @@
     border-radius: 30px;
     margin-right: 15px;
     cursor: pointer;
+    display: inline-block;
 }
 
 .bien button a {
     text-decoration: none;
     color: #3b141c;
     font-weight: 600;
+}
+.bien button:hover {
+    background-color: #f3961c;
+    border-color: #d4b818;
+    transform: scale(1.2);
+    transition: all 0.4s ease;
+}
+.bien button a:hover {
+    color: #ffffff;
+    transform: scale(1.5);
+    transition: all 0.4s ease;
 }
 
 .imagen {
@@ -166,6 +187,21 @@
     justify-content: center;
 }
 
+.menuh2 {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 46px;
+    font-weight: bold;
+    justify-content: flex-start;
+     display: flex;
+    flex-direction: column;
+    padding-top: 0px;
+    padding-bottom: 120px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
 .tarjetas {
     display: flex;
     flex-direction: row;
@@ -181,26 +217,36 @@
 
 .ourmenu h2 {
     font-family: "Courier New", Courier, monospace;
-    font-size: 28px;
+    
     font-weight: bold;
-    padding: 0 40px;
+    
     letter-spacing: 3px;
     margin-bottom: 35px;
-    text-transform: uppercase;
     text-align: center;
-
+    justify-content: start;
 }
 
-.tarjeta1 .tarjeta2 .tarjeta3 {
-    flex: 1;
+.tarjeta1, .tarjeta2, .tarjeta3 {
+    margin-bottom: 40px;
+    padding: 20px;
     width: 33.33%;
     align-items: center;
+    justify-content: center;
 }
 
-.tarjeta1 img .tarjeta2 img .tarjeta3 img {
+.tarjeta1 img, .tarjeta2 img, .tarjeta3 img {
     width: 100%;
     height: 280px;
-    object-fit: contain;
-    display: block;
     margin: 0 auto 20px auto;
+    display: block;
+}
+
+.tarjeta1:hover, .tarjeta2:hover, .tarjeta3:hover {
+    background-color: #383838;
+    transition: background-color 0.3s ease;
+    
+}
+.tarjeta1 img:hover, .tarjeta2 img:hover, .tarjeta3 img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
 }
